@@ -2,6 +2,7 @@ Hi, this section looks at the extraction of Beam Spin Asymmetries, sin(phi) mome
 
 This analysis was performed on Fall2018 RGA CLAS12 data. 
 
+Code for this section can be found in the BSA folder.
 
 # Presentations
 
