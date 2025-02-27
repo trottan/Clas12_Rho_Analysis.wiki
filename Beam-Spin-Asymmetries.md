@@ -5,4 +5,4 @@ This analysis was performed on Fall2018 RGA CLAS12 data.
 
 # Presentations
 
-[Trotta_CLAS12_Colab_2023.pdf](https://github.com/user-attachments/files/19012993/Trotta_CLAS12_Colab_2023.pdf)
+[Trotta_CLAS12_Colab_2023.pdf](https://github.com/user-attachments/files/19012993/Trotta_CLAS12_Colab_2023.1.pdf)
