@@ -11,5 +11,5 @@
   * Fitted the data (based on the fits from pass1)
   * Extracted BSA and sig_LT'/sig_0
 
-* Analysis Note
-  * Finished Andrey and I are double checking them
+* Analysis Note for pass1
+  * Finished- Andrey and I are double checking them 
