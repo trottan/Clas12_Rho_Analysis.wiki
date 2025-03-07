@@ -4,6 +4,9 @@ PDF files for PASS2 data
 [KinPlots_NoCuts.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_NoCuts.pdf)
 
 ## after exclusive cut
+* 0.85 < MM < 1.1 GeV
+* 0.65 < IM < 0.9 GeV
+
 [KinPlots_ExcCuts.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_ExcCuts.pdf)
 
 **Cuts are shown on the Missing Mass and Invariant Mass plots**
