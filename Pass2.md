@@ -3,9 +3,9 @@ PDF files for PASS2 data
 ## Pre-exclusive cut
 
 ## after exclusive cut
-
+https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_NoCuts.pdf
 # Exclusive Kinematics
-
+https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_ExcCuts.pdf
 # Breit Wigner Fit
 [01_IM_rho0.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/01_IM_rho0.pdf)
 [234_IM_rho0.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/234_IM_rho0.pdf)
