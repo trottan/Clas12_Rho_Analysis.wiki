@@ -1,11 +1,11 @@
 PDF files for PASS2 data
-# Particle Kinematics
+# Particle Kinematics and Exclusive Kinematics
 ## Pre-exclusive cut
+[KinPlots_NoCuts.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_NoCuts.pdf)
 
 ## after exclusive cut
-[KinPlots_NoCuts.pdf]https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_NoCuts.pdf
-# Exclusive Kinematics
-[KinPlots_ExcCuts.pdf]https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_ExcCuts.pdf
+[KinPlots_ExcCuts.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/KinPlots_ExcCuts.pdf)
+**Cuts are shown on the Missing Mass and Invariant Mass plots**
 # Breit Wigner Fit
 [01_IM_rho0.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/01_IM_rho0.pdf)
 [234_IM_rho0.pdf](https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/234_IM_rho0.pdf)
