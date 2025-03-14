@@ -3,6 +3,7 @@
   * Next week I hope to have some better matching 
   * Struggling to have -t match along with other kinematics. 
 * Note was updated on Sunday with changes from last Friday.
+* Worked on thesis paper. Add more to introduction
 
 # March 7th 2025
 * HepGen generator for CLAS12
