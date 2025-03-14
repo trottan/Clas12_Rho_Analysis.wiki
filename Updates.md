@@ -1,3 +1,9 @@
+# March 14th 2025
+* worked on HepGen for CLAS12
+  * Next week I hope to have some better matching 
+  * Struggling to have -t match along with other kinematics. 
+* Note was updated on Sunday with changes from last Friday.
+
 # March 7th 2025
 * HepGen generator for CLAS12
   * Matching MC to data is what I am working on, ran a lot MC files so I can match better
@@ -5,7 +11,6 @@
   * https://github.com/trottan/Clas12_Rho_Analysis/wiki/Pass2
 * Analysis Note:
   * Met at 4 PM Friday. Note will be sent out next week.
-  * Fixed: ...
 
 # Feb 28th 2025
 
