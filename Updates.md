@@ -1,6 +1,6 @@
 # March 21st 2025
 * Working on creating similar exclusive cuts as COMPASS
-  * https://github.com/trottan/Clas12_Rho_Analysis/wiki/Pass2
+  * https://github.com/trottan/Clas12_Rho_Analysis/tree/main/pics
   * Still on going
 
 
