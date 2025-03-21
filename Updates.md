@@ -1,10 +1,9 @@
-#March 21st, 2025
-* Updated my kinematic plots with new nu cut and all stats from periods 4,5,6,7,8,9 (These are the only good run periods for 2016 data)
+# March 21st 2025
+* Working on creating similar exclusive cuts as COMPASS
   * https://github.com/trottan/Clas12_Rho_Analysis/wiki/Pass2
-* Created a few scripts for extracting SDMEs with dataframes as Andrey suggested
-  * Working out some bugs
-*Gave a presentation to the COMPASS group
-  * This can be found in the presentation slides
+  * Still on going
+
+
 
 
 # March 14th 2025
