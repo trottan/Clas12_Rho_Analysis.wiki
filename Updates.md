@@ -1,3 +1,11 @@
+# March 28th 2025
+* Worked on updating Thesis paper
+* Worked on HepGen matching
+* Started to look into a background simulation for CLAS12
+  * Are largest background should be SIDIS. Possibly use HepGen to for this? 
+
+
+
 # March 21st 2025
 * Working on creating similar exclusive cuts as COMPASS
   * https://github.com/trottan/Clas12_Rho_Analysis/tree/main/pics
