@@ -1,3 +1,7 @@
+# April 4th 2025
+* Updated the note with the newest MC
+
+ 
 # March 28th 2025
 * Worked on updating Thesis paper
 * Worked on HepGen matching
