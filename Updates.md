@@ -1,6 +1,6 @@
 # April 11th 2025
 * Made an attempt at cutting the delta++ events
-  * uploaded the following presentation to see the new cuts
+  * uploaded the following presentation to see the new cuts(https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/presentation/rho_CLAS12vCompass.pdf)
   * Background still around, but this might open more options
    * Cut mdelta > 1.9 && mdelta < 2: Gives a stronger signal for higher mass pion pairs (f2 region). Possible get a better fit
    * Cut mdelta > 1.2 && mdelta < 1.3: Removes the higher mass pion pairs near f2. However, it makes the f0 signal much larger
