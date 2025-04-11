@@ -1,3 +1,11 @@
+# April 11th 2025
+* Made an attempt at cutting the delta++ events
+  * uploaded the following presentation to see the new cuts
+  * Background still around, but this might open more options
+   * Cut mdelta > 1.9 && mdelta < 2: Gives a stronger signal for higher mass pion pairs (f2 region). Possible get a better fit
+   * Cut mdelta > 1.2 && mdelta < 1.3: Removes the higher mass pion pairs near f2. However, it makes the f0 signal much larger
+   * a cut was made in the in between of these two, but it did change much for pions' invariant mass. 
+
 # April 4th 2025
 * Updated the note with the newest MC
 
