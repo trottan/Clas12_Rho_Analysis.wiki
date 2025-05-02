@@ -1,3 +1,11 @@
+# May 2nd 2025
+* Continuing to get rho signal to be strong in clas12
+  * applying similar cut process as COMPASS
+  * applying delta++ cuts too
+  * Work in progress: COMPASS requires that there are three outgoing particles (not including muon: pip,pim,X) Maybe, doing something similar to clas12 data might reduce the background
+* worked on thesis paper so I have sections on the COMPASS detector added
+
+
 # April 11th 2025
 * Made an attempt at cutting the delta++ events
   * uploaded the following presentation to see the new cuts(https://github.com/trottan/Clas12_Rho_Analysis/blob/main/pics/presentation/rho_CLAS12vCompass.pdf)
