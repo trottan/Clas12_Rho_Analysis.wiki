@@ -3,7 +3,7 @@
   * applying similar cut process as COMPASS
   * applying delta++ cuts too
   * Work in progress: COMPASS requires that there are three outgoing particles (not including muon: pip,pim,X) Maybe, doing something similar to clas12 data might reduce the background
-* worked on thesis paper so I have sections on the COMPASS detector added
+* worked on thesis paper: COMPASS detector in progress, as well as event selection for COMPASS
 
 
 # April 11th 2025
