@@ -1,3 +1,8 @@
+# May 9th 2025
+* Answered most of the question found in the second round of reviews
+* working on my HEPGEN matching so we can use it for the other questions found in the review
+
+
 # May 2nd 2025
 * Continuing to get rho signal to be strong in clas12
   * applying similar cut process as COMPASS
